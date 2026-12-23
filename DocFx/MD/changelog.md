@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [2.3.0] - 2026-12-23
+### Changed
+#### Editor Features
+- Improved support for AI integration. Now supports Unity Pipeline 1.0+
+
 ## [2.3.0] - 2026-11-27
 
 ### Added
